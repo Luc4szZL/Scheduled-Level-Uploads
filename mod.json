@@ -1,0 +1,17 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "luc4szzl.scheduled-level-upload",
+	"name": "Scheduled Level Upload",
+	"version": "v1.0.0",
+	"developer": "Luc4szZL",
+	"description": "Uploads your level whenever you want.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
